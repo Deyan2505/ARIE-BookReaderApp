@@ -1,6 +1,10 @@
 [build]
-  publish = "public"
+  command = "npm run build"
+  publish = "dist"
   functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "24"
 
 [functions]
   included_files = ["data/**", "uploads/1_Paradoksat-na-bolkata.txt", "uploads/1_Paradoksat-na-bolkata.json", "uploads/2_Paradoksat-na-maskata.txt", "uploads/Chovekat-presechna-tochka.txt", "uploads/3_Syankata-na-lyava.txt"]

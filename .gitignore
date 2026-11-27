@@ -1,4 +1,6 @@
 node_modules/
+.netlify/
+dist/
 .claude/
 public/js/*.bak.*
 public/css/*.bak.*

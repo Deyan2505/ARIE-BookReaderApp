@@ -1,5 +1,28 @@
 # Decision Log
 
+### 2026-11-27 — Simplified production release (audio removed)
+
+The current public product is a reading-only library. Remove audio controls,
+players, voice selection, TTS requests and prefetching, local audio routes, and
+audio-only dependencies. Preserve the approved library UI, original books and
+covers, same-origin book API, Canvas reader, pagination, and saved progress.
+This decision supersedes the earlier local audio experiment for the current
+release; it does not authorize edits to the independent ARIE-TTS-LAB project.
+
+### Phase 2A — Canvas and audio
+
+Owner decision A keeps the Canvas renderer and prohibits persistent storage of
+decrypted books. The audio player reads bounded segments from the visible
+Canvas page. Browser-provided Bulgarian voices are supported. The optional
+Edge Read Aloud adapter is bound to the local preview and explicitly enabled
+for review. Any public server synthesis requires a separate review.
+
+### 2026-11-25 — AI Studio library integration
+
+Phase 1 uses the AI Studio React library with the existing same-origin Netlify
+book API, Canvas renderer and reader storage keys. A change to the rendering
+and offline storage policy requires a separate owner decision.
+
 > Record every significant architectural or product decision here.
 > Include: date, what was decided, why, and what alternatives were rejected.
 

@@ -1,5 +1,9 @@
 # Feature Tracker
 
+The approved production version is a reading-only AI Studio library with the
+original Canvas reader, four books and covers, and saved progress. Audio and
+TTS are excluded from this release.
+
 > Update this file when any feature changes status.
 > Status values: ✅ Done | 🔄 In Progress | ⬜ Planned | 🚫 Blocked | ⏸ Deferred | ❌ Rejected
 

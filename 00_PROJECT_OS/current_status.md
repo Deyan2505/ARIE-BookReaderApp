@@ -7,12 +7,24 @@
 
 ## Active Phase
 
+The approved release is a reading-only library. The Google AI Studio library,
+four original books and covers, same-origin Netlify book API, Canvas reader,
+page navigation, and saved reading progress are retained. Audio controls,
+players, TTS routes, prefetching, and the local TTS dependency are excluded.
+No book catalog, identifier, or text changes are part of this release.
+
+The AI Studio UI migration is prepared on `migration/aistudio-ui`. See [the
+migration baseline](AISTUDIO_MIGRATION_BASELINE.md) for the published deploy,
+book hashes, API contract and local review commands.
+
+### Historical phase record
+
 **Phase 1 — Define metadata model for author-owned books**
 Status: ⬜ Not started (awaiting author approval to begin)
 
 ---
 
-## Last Completed Step
+## Historical Status
 
 **Date:** 2026-06-29
 **Step:** Phase 0 complete — Library rendering stabilized, malformed book filtered, layout fixed, security banner fixed on mobile.
